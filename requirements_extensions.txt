@@ -1,0 +1,32 @@
+# Extensions Requirements
+
+# Async
+aiohttp>=3.9.0
+
+# Threading/Processing
+# (Standard library: concurrent.futures, queue, threading)
+
+# Network
+requests>=2.31.0
+
+# Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# ML/AI
+# (Model-specific requirements in requirements.txt)
+
+# Analytics
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Dashboard
+streamlit>=1.28.0
+plotly>=5.18.0
+
+# Monitoring
+prometheus-client>=0.19.0
+
+# Configuration
+pyyaml>=6.0.0
+python-dotenv>=1.0.0

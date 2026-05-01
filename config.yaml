@@ -1,0 +1,126 @@
+# AVATARZBRAIN Configuration
+# Konfiguration für das lokale Second Brain
+
+# Projekt-Informationen
+project:
+  name: "AVATARZBRAIN"
+  version: "1.0.0"
+  description: "Lokales Second Brain mit 1B Multimodalem LLM"
+
+# Pfade
+paths:
+  root: "."
+  src: "src"
+  models: "models"
+  data: "data"
+  knowledge_base: "knowledge_base"
+  logs: "logs"
+
+# Modelle
+models:
+  # Basis-LLM (Text)
+  text:
+    name: "google/gemma-3-1b-it"
+    path: "models/gemma-3-1b-it"
+    max_tokens: 2048
+    temperature: 0.7
+    device: "cuda"  # oder "cpu"
+
+  # Vision-Modell
+  vision:
+    name: "google/gemma-3-1b-it"
+    path: "models/gemma-3-1b-it"
+    max_tokens: 500
+    device: "cuda"
+
+  # Speech-to-Text
+  stt:
+    name: "tiny"
+    path: "models/whisper-tiny"
+    device: "cuda"
+
+  # Text-to-Speech
+  tts:
+    name: "tts_models/en/ljspeech/vits"
+    path: "models/csm-1b"
+    device: "cpu"
+
+# Knowledge Base
+knowledge_base:
+  # Skills (Themenbereiche)
+  skills:
+    - medizin
+    - programmierung
+    - recht
+    - bildung
+    - business
+
+  # Dateiformate
+  formats:
+    - markdown
+    - json
+    - yaml
+
+  # Index-Einstellungen
+  index:
+    auto_update: true
+    update_interval: 3600  # Sekunden
+
+# Deep Research
+research:
+  # Web Scraping
+  scraping:
+    max_pages: 100
+    timeout: 30
+    user_agent: "AVATARZBRAIN/1.0"
+
+  # PDF Extraction
+  pdf:
+    quality: "high"
+    ocr: true
+
+  # Content Processing
+  processing:
+    chunk_size: 1000
+    overlap: 200
+
+# Query Processing
+query:
+  # Search-Einstellungen
+  search:
+    max_results: 10
+    min_relevance: 0.5
+
+  # LLM-Einstellungen
+  llm:
+    max_tokens: 500
+    temperature: 0.3
+    top_p: 0.9
+
+# Performance
+performance:
+  # GPU-Einstellungen
+  gpu:
+    memory_fraction: 0.8
+    allow_growth: true
+
+  # Caching
+  cache:
+    enabled: true
+    size: 1000  # MB
+
+  # Parallelisierung
+  parallel:
+    workers: 4
+    batch_size: 8
+
+# Logging
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  file: "logs/avatarzbrain.log"
+  console: true
+
+# API-Keys (für externe Services)
+api_keys:
+  firecrawl: ""  # Firecrawl API Key
+  # Weitere API-Keys bei Bedarf

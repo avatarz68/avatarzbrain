@@ -1,0 +1,74 @@
+{
+  "summary": {
+    "timestamp": "2026-05-01T21:56:02.727500",
+    "total_suites": 3,
+    "total_tests": 3,
+    "passed": 3,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "pass_rate": 1.0,
+    "total_duration": 2.021688222885132,
+    "suites": {
+      "Workflow": {
+        "name": "Workflow",
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1.0,
+        "duration": 1.0107851028442383
+      },
+      "MultiModel": {
+        "name": "MultiModel",
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1.0,
+        "duration": 1.010124921798706
+      },
+      "Batch": {
+        "name": "Batch",
+        "total": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1.0,
+        "duration": 0.0007781982421875
+      }
+    }
+  },
+  "details": {
+    "Workflow": [
+      {
+        "test_name": "Test Full Workflow",
+        "status": "pass",
+        "duration": 1.0106372833251953,
+        "error": null,
+        "timestamp": "2026-05-01T21:56:01.715670"
+      }
+    ],
+    "MultiModel": [
+      {
+        "test_name": "Test Multi-Model Workflow",
+        "status": "pass",
+        "duration": 1.0099177360534668,
+        "error": null,
+        "timestamp": "2026-05-01T21:56:02.725986"
+      }
+    ],
+    "Batch": [
+      {
+        "test_name": "Test Batch Workflow",
+        "status": "pass",
+        "duration": 0.0005767345428466797,
+        "error": null,
+        "timestamp": "2026-05-01T21:56:02.727002"
+      }
+    ]
+  }
+}

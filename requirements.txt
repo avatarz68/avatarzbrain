@@ -1,0 +1,46 @@
+# AVATARZBRAIN - Requirements
+# Lokales Second Brain mit 1B Multimodalem LLM
+
+# Core ML Frameworks
+torch>=2.0.0
+transformers>=4.36.0
+accelerate>=0.25.0
+bitsandbytes>=0.41.0
+
+# Vision
+Pillow>=10.0.0
+
+# Audio
+openai-whisper>=20231117
+TTS>=0.22.0
+
+# Web Scraping & Content Extraction
+firecrawl-py>=1.0.0
+beautifulsoup4>=4.12.0
+html2text>=2020.1.16
+requests>=2.31.0
+
+# PDF Processing
+marker-pdf>=0.2.0
+pymupdf>=1.23.0
+
+# Data Processing
+pandas>=2.1.0
+numpy>=1.24.0
+
+# File Search & Indexing
+ripgrep>=14.0.0
+
+# Utilities
+pyyaml>=6.0.1
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+colorama>=0.4.6
+
+# Optional: Obsidian Integration
+# (manuell installieren)
+
+# Development
+pytest>=7.4.0
+black>=23.0.0
+flake8>=6.0.0

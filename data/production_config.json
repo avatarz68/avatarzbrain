@@ -1,0 +1,63 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8000,
+    "workers": 4,
+    "worker_class": "uvicorn.workers.UvicornWorker",
+    "timeout": 60,
+    "keepalive": 5
+  },
+  "security": {
+    "require_https": true,
+    "hsts_enabled": true,
+    "hsts_max_age": 31536000,
+    "csp_enabled": true,
+    "xframe_options": "DENY"
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "json",
+    "rotation": "daily",
+    "retention": 30,
+    "max_size_mb": 100
+  },
+  "monitoring": {
+    "enabled": true,
+    "metrics_port": 9090,
+    "health_check_path": "/health",
+    "metrics_path": "/metrics"
+  },
+  "database": {
+    "url": "sqlite:///./data/production.db",
+    "pool_size": 10,
+    "max_overflow": 20,
+    "echo": false
+  },
+  "cache": {
+    "enabled": true,
+    "backend": "redis",
+    "ttl": 3600,
+    "max_size": 1000
+  },
+  "rate_limit": {
+    "enabled": true,
+    "default_limit": "100/minute",
+    "storage_url": "memory://"
+  },
+  "cors": {
+    "enabled": true,
+    "origins": [
+      "*"
+    ],
+    "methods": [
+      "GET",
+      "POST",
+      "PUT",
+      "DELETE"
+    ],
+    "allow_headers": [
+      "*"
+    ],
+    "allow_credentials": true
+  }
+}

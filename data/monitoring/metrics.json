@@ -1,0 +1,13 @@
+[
+  {
+    "timestamp": "2026-05-01T11:57:35.886465",
+    "cpu_percent": 13.8,
+    "memory_percent": 21.2,
+    "disk_usage": 6.5,
+    "network_io": {
+      "bytes_sent": 43420165489,
+      "bytes_recv": 179196132924
+    },
+    "process_count": 432
+  }
+]

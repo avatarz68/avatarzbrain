@@ -1,0 +1,26 @@
+{
+  "dashboard": {
+    "title": "AVATARZBRAIN Monitoring",
+    "panels": [
+      {
+        "title": "CPU Usage",
+        "targets": [
+          {
+            "expr": "rate(process_cpu_seconds_total[5m]) * 100"
+          }
+        ],
+        "type": "graph"
+      },
+      {
+        "title": "Memory Usage",
+        "targets": [
+          {
+            "expr": "process_resident_memory_bytes / 1024 / 1024"
+          }
+        ],
+        "type": "graph"
+      }
+    ],
+    "refresh": "5s"
+  }
+}

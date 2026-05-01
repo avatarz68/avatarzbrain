@@ -1,0 +1,40 @@
+# Production Requirements
+
+# Security
+cryptography>=41.0.0
+pyjwt>=2.8.0
+python-dotenv>=1.0.0
+
+# Monitoring
+prometheus-client>=0.19.0
+psutil>=5.9.0
+
+# Caching
+redis>=5.0.0
+hiredis>=2.2.0
+
+# Database
+psycopg2-binary>=2.9.9
+sqlalchemy>=2.0.0
+
+# Server
+uvicorn[standard]>=0.24.0
+gunicorn>=21.2.0
+
+# Security Scanning
+bandit>=1.7.5
+safety>=2.3.0
+
+# Performance
+memory-profiler>=0.61.0
+
+# Logging
+python-json-logger>=2.0.0
+
+# Email (optional)
+# smtplib (stdlib)
+# emails (optional)
+
+# SSL
+# openssl (system)
+certifi>=2023.7.0

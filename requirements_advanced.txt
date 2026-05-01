@@ -1,0 +1,41 @@
+# AVATARZBRAIN - Advanced Features Requirements
+
+# Core (aus requirements.txt)
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# Fine-Tuning
+torch>=2.0.0
+transformers>=4.35.0
+peft>=0.6.0
+datasets>=2.14.0
+accelerate>=0.24.0
+
+# RAG
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.0
+numpy>=1.24.0
+
+# Knowledge Graph
+networkx>=3.1.0
+matplotlib>=3.7.0
+
+# Optional: Für Vision und Audio
+torchvision>=0.15.0
+torchaudio>=2.0.0
+soundfile>=0.12.0
+librosa>=0.10.0
+Pillow>=10.0.0
+
+# Optional: Für Web Scraping
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+
+# Optional: Für PDF
+pymupdf>=1.23.0
+
+# Web Interface
+streamlit>=1.28.0
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+websockets>=12.0

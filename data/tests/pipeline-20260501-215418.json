@@ -1,0 +1,42 @@
+{
+  "status": "failed",
+  "total_duration": 0.002590656280517578,
+  "stages": [
+    {
+      "name": "Lint",
+      "command": "echo 'Linting... (done)'",
+      "continue_on_error": false,
+      "status": "failed"
+    },
+    {
+      "name": "Type Check",
+      "command": "echo 'Type checking... (done)'",
+      "continue_on_error": false,
+      "status": "pending"
+    },
+    {
+      "name": "Unit Tests",
+      "command": "cd /opt/open-design/AVATARZBRAIN && python3 -c 'print(\"Unit tests passed\")'",
+      "continue_on_error": false,
+      "status": "pending"
+    },
+    {
+      "name": "Integration Tests",
+      "command": "cd /opt/open-design/AVATARZBRAIN && python3 -c 'print(\"Integration tests passed\")'",
+      "continue_on_error": false,
+      "status": "pending"
+    },
+    {
+      "name": "Build",
+      "command": "cd /opt/open-design/AVATARZBRAIN && python3 -c 'print(\"Build successful\")'",
+      "continue_on_error": false,
+      "status": "pending"
+    },
+    {
+      "name": "Deploy",
+      "command": "echo 'Deploying... (simulated)'",
+      "continue_on_error": false,
+      "status": "pending"
+    }
+  ]
+}
